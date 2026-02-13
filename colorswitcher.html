@@ -31,6 +31,15 @@
         let white = document.getElementById("white");
         white.addEventListener("click", switchToWhite );
 
+        function switchToRed()
+        {
+            let body_element = document.getElementById("body_element");
+            body_element.style = "background-color:red";
+        }
+
+        let red = document.getElementById("red");
+        white.addEventListener("click", switchTored );
+
         function switchToRandom()
         {
             let body_element = document.getElementById("body_element");
@@ -38,7 +47,7 @@
             
             if (random_color == 0)
             {
-                body_element.style = "background-color:red";
+                body_element.style = "background-color:aqua";
             }
             else if (random_color == 1)
             {
